@@ -20,6 +20,9 @@ XT build.
   applies the RX 5600 XT / Series S defaults on first run, enables the
   corner-weights records switch, and keeps frame generation off; package
   READMEs and the build record. No game files, cache, or logs are included.
+- The unchanged upstream `LumeGX Launcher.exe` (LumeGX Vista by dgm21,
+  GPL-3.0-or-later) is included in both packages as an optional advanced
+  launcher; normal play uses `Play Nacho 5600 XT.exe`.
 - `Nacho-5600XT-native-znver3-OPTIONAL.zip`: same package, except the engine
   executable is rebuilt from the same source with
   `RUSTFLAGS="-C target-cpu=znver3"`; the official engine executable ships

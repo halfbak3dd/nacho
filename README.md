@@ -36,6 +36,10 @@ SHA-256 hashes and sizes: [Nacho-5600XT-sha256.txt](Nacho-5600XT-sha256.txt).
 5. Read `NACHO-5600XT-README.txt` inside the package for defaults,
    troubleshooting, clean-cache test notes, and native-build fallback steps.
 
+The packages also include the upstream `LumeGX Launcher.exe` (LumeGX Vista by
+dgm21) unchanged as an optional advanced launcher. You do not need it when
+playing through `Play Nacho 5600 XT.exe`.
+
 ## Defaults (applied on first run; later in-game changes persist)
 
 - Xbox Series S profile, 1920x1080, 30 FPS cap, borderless
@@ -64,8 +68,8 @@ and hashes: [nacho-build-record.txt](nacho-build-record.txt).
 
 ## Tiers
 
-This is the low-tier build for RX 5600 XT-class RDNA 1 cards. Higher-tier
-cards should use the high-tier build instead. Do not mix the two folders.
+This is the low-tier build for RX 5600 XT-class RDNA 1 cards. Do not mix this
+folder with other builds or tiers.
 
 ## Source and license
 
