@@ -1,0 +1,97 @@
+Nacho 5600 XT build record - low-tier RX 5600 XT package
+========================================================
+
+Purpose
+-------
+This record documents the binaries used by the Nacho 5600 XT low-tier package
+and the optional native-CPU rebuild of the LumeGX 1.0.8 engine. The official
+1.0.8 engine binary stays the default in Nacho-5600XT-low-tier.zip. The native
+binary ships only in Nacho-5600XT-native-znver3-OPTIONAL.zip, with the official
+binary kept beside it as a fallback.
+
+No performance claim is made. Neither engine binary was benchmarked or played
+in the game on the target RX 5600 XT / Ryzen 5 5500 machine by the packager.
+Any performance or stability comparison is left to the user on real hardware.
+
+Upstream source
+---------------
+Repository:   https://github.com/gabztoo/LumeGX-RDNA1
+Commit:       d9b9e5e787613f529fd77745aad0505a9972d2c5
+Commit date:  2026-12-15 21:44:35 -0400
+Commit title: release: version 1.0.8
+License:      GPL-3.0-or-later (see LICENSE)
+Source state: clean clone of the commit above; git status showed no modified
+              or untracked files; no local source edits.
+
+Toolchain
+---------
+Selected by the upstream repository's rust-toolchain.toml:
+  rustc 1.98.1 (48a229cea 2026-09-01)
+  cargo 1.98.1 (797e8a9bc 2026-08-05)
+  host target: x86_64-pc-windows-msvc
+  profile: minimal; components: rustfmt, clippy
+Build command (run from the clean source clone):
+  cargo build --release --locked
+  (builds the game engine package of the upstream workspace)
+
+Engine binaries
+---------------
+A) Official LumeGX 1.0.8 release binary (default engine in the standard zip)
+   bytes:   16,666,112
+   SHA-256: A171FC82E34D53BBCFF9AB59E1B527DCA29241C16F8F17A5106C92AE57C629FC
+   Used unchanged in Nacho-5600XT-low-tier.zip. The same binary is included
+   in the optional package as the fallback executable in bin\, restored by
+   USE-OFFICIAL-FALLBACK.cmd.
+
+B) Baseline rebuild, no RUSTFLAGS (control only; not shipped)
+   bytes:   16,672,256
+   SHA-256: 1A601E8C804FD8833A4C326B13001249203CD04A08F89B1B1FC04515AF91DE63
+   build:   cargo build --release --locked; finished in 3m16s; log kept at
+            brother-build\lume-build-baseline.log
+   note:    not byte-identical to the official release binary; kept as a
+            same-source control build only.
+
+C) Native Zen 3 rebuild (RUSTFLAGS="-C target-cpu=znver3")
+   bytes:   17,146,368
+   SHA-256: 1A62E5E32DBEE67828A79F2B6B079397A0B9C5B2215DD329EF727B8502E95478
+   build:   RUSTFLAGS="-C target-cpu=znver3" cargo build --release --locked;
+            finished in 2m12s; log kept at
+            brother-build\lume-build-znver3.log
+   smoke:   starts and prints its --help output on the build machine.
+   requirement: AMD Zen 3 (or newer Zen) CPU. Older CPUs may crash. The target
+            machine has a Ryzen 5 5500 (Zen 3).
+   shipped: as the bin engine executable only in
+            Nacho-5600XT-native-znver3-OPTIONAL.zip. The official binary (A) is
+            included there as the fallback.
+
+Skipped: fat LTO with codegen-units=1 had already been tested upstream
+(commit dea5a24) with no measured gain and was not used here.
+
+Nacho launcher
+--------------
+File:     Play Nacho 5600 XT.exe
+bytes:    18,944
+SHA-256:  E07ECBDCFD39DB4D3C80492094CAA0D786DA839ADB04295A111B88F4C0D2AE7D
+built:    .NET Framework csc.exe 14.8.10001.0 from launcher/PlayNacho5600XT.cs
+behavior: applies the RX 5600 XT / Series S first-run defaults, keeps frame
+          generation forced off, and sets the corner-weights records switch
+          (same switch as the RX 5700 XT preset script shipped in 1.0.8;
+          documented upstream as drawing records that read barycentrics
+          without the extra geometry stage). It does not change visuals.
+
+Other package notes
+-------------------
+- The engine binary and bin\shader-replace\ (162 files) are untouched from
+  official LumeGX 1.0.8 in both zips.
+- Saves and storage under data\7952987A\ are the migrated LumeGX progress; no
+  cache or logs are included.
+- README files updated for the Nacho 5600 XT branding, optional native
+  candidate notes, Zen 3-only warning, official fallback instructions, and
+  the corner-weights clean-cache test note.
+
+Clean-cache test note
+---------------------
+If comparing the corner-weights records switch on versus off, run the test
+with a clean cache folder so pipelines built under the other setting are not
+reused. Move or delete cache\ before the test, let the first load finish
+rebuilding it, and keep cache\ in place for normal play.

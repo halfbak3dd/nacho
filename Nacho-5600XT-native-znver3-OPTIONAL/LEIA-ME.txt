@@ -1,0 +1,61 @@
+﻿LumeGX 1.0.8 · RDNA 1
+
+Português (Brasil)
+
+A 1.0.8 é a versão estável que sucede as betas da 1.0.8. Ela junta o launcher LumeGX Vista, criado por dgm21 (https://github.com/dgm21/LumeGX-Vista), e o trabalho de desempenho na RX 5700 XT feito por SonicRaT (#45 (https://github.com/gabztoo/LumeGX-RDNA1/pull/45)).
+
+Instalação e atualização
+
+1. Pela 1.0.7 ou por uma beta com o Vista, atualize pelo próprio launcher. Para instalar à mão, baixe LumeGX-1.0.8.zip, feche o jogo e extraia o ZIP sobre uma cópia da sua instalação. Guarde a original.
+2. Abra LumeGX Launcher.exe e confira a versão 1.0.8. O ZIP não inclui o jogo nem o HelixSR.
+3. As opções salvas são preservadas. Na primeira abertura, todos os shaders são traduzidos de novo, uma única vez, e o cache de pipelines é refeito. O primeiro carregamento demora mais.
+
+O que mudou desde a 1.0.7
+
+- Novo launcher: LumeGX Vista de dgm21. Inglês, espanhol e português, abas Comunidade, Laboratório e Ferramentas, histórico de versões, backups e restauração. O botão Baixar do Preset K do HelixSR continua.
+- GPU mais leve na RX 5700 XT (SonicRaT, #45). Iluminação diferida, iluminação de tecidos, máscaras de sombra, composição final e histograma de exposição passam a usar versões próprias e mais leves. As cascatas de sombra do sol usam a forma traduzida, que é mais rápida. Segundo o autor, são cerca de 4 a 5 ms a menos por frame no prólogo a 1440p.
+- Luz de interiores sem ray tracing. As sondas de tela passam a ser calculadas pela profundidade da cena, no lugar dos raios do jogo, e as partículas e os reflexos não iluminam mais os cômodos com névoa azul. O perfil de luz do dia das betas foi substituído por essa luz, e a opção Iluminação interior do launcher não muda mais nada.
+- Tela do celular legível em interiores, na rua e em cutscenes.
+- CPU: a espera do jogo pela GPU passa a dormir em vez de girar (WaitOnAddress). Lotes de malhas com até 128 execuções, menos barreiras e menos trocas de estado.
+- Tradutor de shaders: formas próprias da AMD, multiplicações simples, menos seleções de lane e correções trazidas do larpcity.
+- Arquivos danificados identificados. Uma leitura do DirectStorage que falha diz o nome do arquivo (issue #14).
+
+Se algo parecer errado
+
+As mudanças principais podem ser desligadas no campo Variáveis de ambiente do launcher (extra no launcher.ini):
+
+- pontos pretos ou piscando: LARP_LEGACY_MUL_PLAIN=0
+- luz estranha em cômodos: LARP_SCREEN_PROBES=title
+- névoa sem as luzes locais: LARP_FOG_LOCAL_LIGHTS=1
+
+Em caso de falha, informe GPU, driver, CPU, RAM, cena e opções em Issues (https://github.com/gabztoo/LumeGX-RDNA1/issues). Para voltar, restaure a versão anterior em Ferramentas no launcher.
+
+English
+
+1.0.8 is the stable release that follows the 1.0.8 betas. It brings the LumeGX Vista launcher by dgm21 (https://github.com/dgm21/LumeGX-Vista) and SonicRaT's RX 5700 XT performance work (#45 (https://github.com/gabztoo/LumeGX-RDNA1/pull/45)).
+
+Install or upgrade
+
+1. From 1.0.7 or a Vista beta, update from the launcher. To install by hand, download LumeGX-1.0.8.zip, close the game and extract the ZIP over a copy of your installation. Keep the original.
+2. Open LumeGX Launcher.exe and check that it shows 1.0.8. The ZIP includes neither the game nor HelixSR.
+3. Saved options are kept. On first start every shader is translated again, once, and the pipeline cache is rebuilt, so the first load takes longer.
+
+What changed since 1.0.7
+
+- New launcher: LumeGX Vista by dgm21. English, Spanish and Portuguese, Community, Lab and Tools tabs, version history, backups and recovery. HelixSR's Preset K Get it button stays.
+- Lighter GPU work on the RX 5700 XT (SonicRaT, #45). Deferred lighting, cloth lighting, shadow masks, the final composite and the exposure histogram use lighter forms of their own. The sun's shadow cascades use the faster translated form. The author measured about 4 to 5 ms less a frame in the prologue at 1440p.
+- Interior light without ray tracing. Screen probes are traced against the scene depth instead of the game's rays, and particles and reflections no longer fill rooms with a blue haze. The betas' daylight profile is replaced by this light, and the launcher's Interior lighting option no longer changes anything.
+- Readable phone screen indoors, outdoors and in cutscenes.
+- CPU: the game's wait for the GPU sleeps instead of spinning (WaitOnAddress). Mesh batches of up to 128 executions, fewer barriers and fewer state changes.
+- Shader translator: AMD-specific forms, plain multiplies, fewer lane selects and fixes picked from larpcity.
+- Damaged files named. A failed DirectStorage read names its file (issue #14).
+
+If something looks wrong
+
+The main changes can be turned off in the launcher's Environment variables field (extra in launcher.ini):
+
+- black or flickering dots: LARP_LEGACY_MUL_PLAIN=0
+- odd light in rooms: LARP_SCREEN_PROBES=title
+- fog without local lights: LARP_FOG_LOCAL_LIGHTS=1
+
+If something fails, report GPU, driver, CPU, RAM, scene and options in Issues (https://github.com/gabztoo/LumeGX-RDNA1/issues). To go back, restore the previous version in the launcher's Tools.
