@@ -13,27 +13,27 @@ Everything is attached to the
 [release nacho-v1.0.8](https://github.com/halfbak3dnacho/nacho/releases/tag/nacho-v1.0.8),
 and the same build files are stored directly in this repository on `main`:
 
-- packaged zips in the repository root: `Nacho-5600XT-low-tier.zip`,
-  `Nacho-5600XT-native-znver3-OPTIONAL.zip`, `LumeGX-RDNA1-d9b9e5e-source.zip`
-- unpacked builds in `Nacho-5600XT/` and `Nacho-5600XT-native-znver3-OPTIONAL/`
+- packaged zips in the repository root: `nacho-low-tier.zip`,
+  `nacho-native-znver3-OPTIONAL.zip`, `LumeGX-RDNA1-d9b9e5e-source.zip`
+- unpacked builds in `nacho/` and `nacho-native-znver3-OPTIONAL/`
 
 | File | What it is |
 |---|---|
-| [Nacho-5600XT-low-tier.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.8/Nacho-5600XT-low-tier.zip) | **Recommended.** Official LumeGX 1.0.8 engine binary unchanged; Nacho launcher; migrated saves/storage. |
-| [Nacho-5600XT-native-znver3-OPTIONAL.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.8/Nacho-5600XT-native-znver3-OPTIONAL.zip) | **Optional, Zen 3 CPUs only.** Same package with the engine rebuilt using `-C target-cpu=znver3`; official engine binary included as fallback. |
+| [nacho-low-tier.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.8/nacho-low-tier.zip) | **Recommended.** Official LumeGX 1.0.8 engine binary unchanged; Nacho launcher; migrated saves/storage. |
+| [nacho-native-znver3-OPTIONAL.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.8/nacho-native-znver3-OPTIONAL.zip) | **Optional, Zen 3 CPUs only.** Same package with the engine rebuilt using `-C target-cpu=znver3`; official engine binary included as fallback. |
 | [LumeGX-RDNA1-d9b9e5e-source.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.8/LumeGX-RDNA1-d9b9e5e-source.zip) | Upstream source at commit `d9b9e5e` (GPL-3.0-or-later). |
 
-SHA-256 hashes and sizes: [Nacho-5600XT-sha256.txt](Nacho-5600XT-sha256.txt).
+SHA-256 hashes and sizes: [nacho-sha256.txt](nacho-sha256.txt).
 
 ## Quick start
 
-1. Extract the zip anywhere, e.g. `C:\Nacho-5600XT`.
+1. Extract the zip anywhere, e.g. `C:\nacho`.
 2. Double-click **Play Nacho 5600 XT.exe**.
 3. On the first run only, pick the game folder that contains
    `game_scarlett_master.exe`.
 4. The first load builds the pipeline cache; leave the window open. Later
    launches reuse `cache\` and are faster. Do not delete `cache\`.
-5. Read `NACHO-5600XT-README.txt` inside the package for defaults,
+5. Read `nacho-README.txt` inside the package for defaults,
    troubleshooting, clean-cache test notes, and native-build fallback steps.
 
 The packages also include the upstream `LumeGX Launcher.exe` (LumeGX Vista by
@@ -53,7 +53,7 @@ playing through `Play Nacho 5600 XT.exe`.
 
 ## Optional native Zen 3 candidate
 
-`Nacho-5600XT-native-znver3-OPTIONAL.zip` differs from the standard package
+`nacho-native-znver3-OPTIONAL.zip` differs from the standard package
 only in the engine executable and the added fallback helper files. The engine
 was rebuilt from the same 1.0.8 source with:
 

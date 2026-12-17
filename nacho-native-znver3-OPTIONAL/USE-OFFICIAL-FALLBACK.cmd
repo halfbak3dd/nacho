@@ -14,5 +14,5 @@ if errorlevel 1 (
   exit /b 1
 )
 echo Official LumeGX 1.0.8 engine executable restored.
-echo Start the game again with "Play LumeGX 5600 XT.exe".
+echo Start the game again with "Play Nacho 5600 XT.exe".
 pause
