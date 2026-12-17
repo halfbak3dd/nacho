@@ -2,7 +2,7 @@
 
 This is a **public testing fork** for the pending **nacho low-tier launcher v3** candidate
 (Style B, "Nacho Medianoche"). It is not the stable release. The stable low-tier build stays at
-[halfbak3dnacho/nacho release nacho-v1.0.9](https://github.com/halfbak3dnacho/nacho/releases/tag/nacho-v1.0.9).
+[halfbak3dnacho/nacho release nacho-v1.0.10](https://github.com/halfbak3dnacho/nacho/releases/tag/nacho-v1.0.10).
 
 ## What you are testing
 
@@ -31,7 +31,7 @@ This is a **public testing fork** for the pending **nacho low-tier launcher v3**
   `FSR Performance`, or drop output resolution if VRAM is tight.
 - Upstream's engine fix was tested on an RX 5700 XT 8 GB; other Navi 10/12/14 cards are not
   confirmed. Upstream triage notes list RX 5600 XT and RX 5500 XT reports.
-- Please test the stable build too if you can: [nacho-v1.0.9](https://github.com/halfbak3dnacho/nacho/releases/tag/nacho-v1.0.9).
+- Please test the stable build too if you can: [nacho-v1.0.10](https://github.com/halfbak3dnacho/nacho/releases/tag/nacho-v1.0.10).
   Comparing the test candidate against stable on the same PC/settings is the most useful result.
 
 ## How to test
@@ -80,7 +80,7 @@ ideal; a short "works for me" with the required info below is still very useful.
 - **System:** exact GPU model and VRAM (e.g. RX 5600 XT 6 GB), graphics driver version (Adrenalin),
   CPU, RAM, Windows version/build, display resolution and scaling.
 - **Build under test:** package zip name + SHA-256, `Play Nacho Launcher.exe` size + SHA-256,
-  `nacho-build-record.txt` from the test folder. Say whether you also tried stable `nacho-v1.0.9`
+  `nacho-build-record.txt` from the test folder. Say whether you also tried stable `nacho-v1.0.10`
   and whether it behaved the same.
 - **What you did:** steps to reproduce, route/scene or menu, whether you started from a clean or
   existing cache, theme used (`nacho-theme.ini`), and any `user.env` changes.
