@@ -4,7 +4,7 @@
 > - Test build: [nacho-launcher-v3-test.zip](https://github.com/halfbak3dd/nacho/releases/download/nacho-testing-v3-20261217/nacho-launcher-v3-test.zip) (84,179,417 bytes, SHA-256 `5EA700350C841BCF218CBA86B130726C75790417CCB59F1AD72438D96BCB7306`)
 > - Read first: [TESTING.md](TESTING.md) - what changed, how to test, and how to report results
 > - Report your test: [open a launcher v3 test report](https://github.com/halfbak3dd/nacho/issues/new?template=testing-report.md)
-> - Stable build: [upstream nacho-v1.0.9](https://github.com/halfbak3dnacho/nacho/releases/tag/nacho-v1.0.9)
+> - Stable build: [upstream nacho-v1.0.10](https://github.com/halfbak3dnacho/nacho/releases/tag/nacho-v1.0.10)
 >
 > The candidate is a launcher-only UI/branding change (same official LumeGX 1.0.8 engine and defaults, no performance claim); it has passed the launch contract test but has not been run on RDNA 1 hardware yet. This fork's stable README content is below for reference; use upstream `halfbak3dnacho/nacho` for the stable release and downloads.
 
