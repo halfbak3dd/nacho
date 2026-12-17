@@ -1,6 +1,6 @@
-# Nacho 5600 XT - low-tier build and launcher (RX 5600 XT / RDNA 1)
+# nacho - low-tier build and launcher (RX 5600 XT / RDNA 1)
 
-**Nacho 5600 XT** is a custom launcher and package for the **LumeGX 1.0.8**
+**nacho** is a custom launcher and package for the **LumeGX 1.0.8**
 engine (GPL-3.0-or-later, upstream `gabztoo/LumeGX-RDNA1`), configured for an
 RX 5600 XT (RDNA 1) card. The official engine binary and official rendering
 are kept intact. The package includes the Nacho launcher, migrated LumeGX
@@ -75,5 +75,5 @@ folder with other builds or tiers.
 
 - Upstream project: [gabztoo/LumeGX-RDNA1](https://github.com/gabztoo/LumeGX-RDNA1)
   at commit `d9b9e5e787613f529fd77745aad0505a9972d2c5` (LumeGX 1.0.8).
-- Nacho 5600 XT is the custom launcher/package layer for this build.
+- nacho is the custom launcher/package layer for this build.
 - License: GPL-3.0-or-later; see [LICENSE](LICENSE) and [SOURCE.md](SOURCE.md).
