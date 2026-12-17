@@ -1,0 +1,4 @@
+# This repository is a binary package plus its small C# launcher/source.
+# The .cmd fallback helper is packaging glue, not application source; keep
+# GitHub Linguist from labelling the repository as a Batchfile project.
+*.cmd linguist-documentation
