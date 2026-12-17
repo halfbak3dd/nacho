@@ -78,7 +78,7 @@ Nacho launcher
 File:     Play Nacho Launcher.exe (renamed from Play Nacho 5600 XT.exe)
 bytes:    18,432
 SHA-256:  27C8A8936EE5A88E47EA081A27C1A26E8AF5C6C332D8516EEA92B30513E67F7C
-built:    .NET Framework csc.exe 14.8.10001.0 from launcher/PlayNacho5600XT.cs
+built:    .NET Framework csc.exe 14.8.10001.0 from launcher/PlayNachoLauncher.cs
           (csc /nologo /codepage:65001 /optimize+ /target:winexe /platform:x64)
           Strings updated for the rename and RDNA 1 scope: assembly
           title/description/product, dialog title, package error text, desktop

@@ -17,7 +17,7 @@ files. No game files, cache, or logs are included.
 ## Downloads
 
 Everything is attached to the
-[release nacho-v1.0.9](https://github.com/halfbak3dnacho/nacho/releases/tag/nacho-v1.0.9),
+[release nacho-v1.0.10](https://github.com/halfbak3dnacho/nacho/releases/tag/nacho-v1.0.10),
 and the same build files are stored directly in this repository on `main`:
 
 - packaged zips in the repository root: `nacho-low-tier.zip`,
@@ -26,9 +26,9 @@ and the same build files are stored directly in this repository on `main`:
 
 | File | What it is |
 |---|---|
-| [nacho-low-tier.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.9/nacho-low-tier.zip) | **Recommended.** Official LumeGX 1.0.8 engine binary unchanged; Nacho launcher; migrated saves/storage. |
-| [nacho-native-znver3-OPTIONAL.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.9/nacho-native-znver3-OPTIONAL.zip) | **Optional, Zen 3 CPUs only.** Same package with the engine rebuilt using `-C target-cpu=znver3`; official engine binary included as fallback. |
-| [LumeGX-RDNA1-d9b9e5e-source.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.9/LumeGX-RDNA1-d9b9e5e-source.zip) | Upstream source at commit `d9b9e5e` (GPL-3.0-or-later). |
+| [nacho-low-tier.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.10/nacho-low-tier.zip) | **Recommended.** Official LumeGX 1.0.8 engine binary unchanged; Nacho launcher; migrated saves/storage. |
+| [nacho-native-znver3-OPTIONAL.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.10/nacho-native-znver3-OPTIONAL.zip) | **Optional, Zen 3 CPUs only.** Same package with the engine rebuilt using `-C target-cpu=znver3`; official engine binary included as fallback. |
+| [LumeGX-RDNA1-d9b9e5e-source.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.10/LumeGX-RDNA1-d9b9e5e-source.zip) | Upstream source at commit `d9b9e5e` (GPL-3.0-or-later). |
 
 SHA-256 hashes and sizes: [nacho-sha256.txt](nacho-sha256.txt).
 
