@@ -10,7 +10,7 @@ files. No game files, cache, or logs are included.
 ## Downloads
 
 Everything is attached to the
-[release nacho-v1.0.8](https://github.com/halfbak3dnacho/nacho-5600xt/releases/tag/nacho-v1.0.8),
+[release nacho-v1.0.8](https://github.com/halfbak3dnacho/nacho/releases/tag/nacho-v1.0.8),
 and the same build files are stored directly in this repository on `main`:
 
 - packaged zips in the repository root: `Nacho-5600XT-low-tier.zip`,
@@ -19,9 +19,9 @@ and the same build files are stored directly in this repository on `main`:
 
 | File | What it is |
 |---|---|
-| [Nacho-5600XT-low-tier.zip](https://github.com/halfbak3dnacho/nacho-5600xt/releases/download/nacho-v1.0.8/Nacho-5600XT-low-tier.zip) | **Recommended.** Official LumeGX 1.0.8 engine binary unchanged; Nacho launcher; migrated saves/storage. |
-| [Nacho-5600XT-native-znver3-OPTIONAL.zip](https://github.com/halfbak3dnacho/nacho-5600xt/releases/download/nacho-v1.0.8/Nacho-5600XT-native-znver3-OPTIONAL.zip) | **Optional, Zen 3 CPUs only.** Same package with the engine rebuilt using `-C target-cpu=znver3`; official engine binary included as fallback. |
-| [LumeGX-RDNA1-d9b9e5e-source.zip](https://github.com/halfbak3dnacho/nacho-5600xt/releases/download/nacho-v1.0.8/LumeGX-RDNA1-d9b9e5e-source.zip) | Upstream source at commit `d9b9e5e` (GPL-3.0-or-later). |
+| [Nacho-5600XT-low-tier.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.8/Nacho-5600XT-low-tier.zip) | **Recommended.** Official LumeGX 1.0.8 engine binary unchanged; Nacho launcher; migrated saves/storage. |
+| [Nacho-5600XT-native-znver3-OPTIONAL.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.8/Nacho-5600XT-native-znver3-OPTIONAL.zip) | **Optional, Zen 3 CPUs only.** Same package with the engine rebuilt using `-C target-cpu=znver3`; official engine binary included as fallback. |
+| [LumeGX-RDNA1-d9b9e5e-source.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.8/LumeGX-RDNA1-d9b9e5e-source.zip) | Upstream source at commit `d9b9e5e` (GPL-3.0-or-later). |
 
 SHA-256 hashes and sizes: [Nacho-5600XT-sha256.txt](Nacho-5600XT-sha256.txt).
 
