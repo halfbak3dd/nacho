@@ -7,7 +7,7 @@ DLLs fetched by the LumeGX launcher, an optional SDL3.dll (controllers), the one
 launcher that applies the RX 5600 XT defaults on first run, and this guide.
 
 QUICK START
-1. Extract this ZIP anywhere, e.g. C:\Nacho-5600XT.
+1. Extract this ZIP anywhere, e.g. C:\nacho.
 2. Double-click "Play Nacho 5600 XT.exe".
 3. First time only: pick the folder that contains game_scarlett_master.exe.
    The launcher creates the desktop shortcut "Play Nacho 5600 XT" and starts directly.

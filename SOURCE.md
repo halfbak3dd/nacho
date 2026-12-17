@@ -13,7 +13,7 @@
 Nacho 5600 XT is the custom launcher/package layer for this low-tier RX 5600
 XT build.
 
-- `Nacho-5600XT-low-tier.zip`: official LumeGX 1.0.8 engine executable and
+- `nacho-low-tier.zip`: official LumeGX 1.0.8 engine executable and
   official `bin\shader-replace` files, redistributed unmodified; D3D12 Agility
   SDK, FSR, and SDL3 runtime DLLs; migrated LumeGX saves/storage under
   `data\7952987A\`; the standalone `Play Nacho 5600 XT.exe` launcher that
@@ -23,7 +23,7 @@ XT build.
 - The unchanged upstream `LumeGX Launcher.exe` (LumeGX Vista by dgm21,
   GPL-3.0-or-later) is included in both packages as an optional advanced
   launcher; normal play uses `Play Nacho 5600 XT.exe`.
-- `Nacho-5600XT-native-znver3-OPTIONAL.zip`: same package, except the engine
+- `nacho-native-znver3-OPTIONAL.zip`: same package, except the engine
   executable is rebuilt from the same source with
   `RUSTFLAGS="-C target-cpu=znver3"`; the official engine executable ships
   beside it as a fallback, restored by `USE-OFFICIAL-FALLBACK.cmd`.

@@ -5,8 +5,8 @@ Purpose
 -------
 This record documents the binaries used by the Nacho 5600 XT low-tier package
 and the optional native-CPU rebuild of the LumeGX 1.0.8 engine. The official
-1.0.8 engine binary stays the default in Nacho-5600XT-low-tier.zip. The native
-binary ships only in Nacho-5600XT-native-znver3-OPTIONAL.zip, with the official
+1.0.8 engine binary stays the default in nacho-low-tier.zip. The native
+binary ships only in nacho-native-znver3-OPTIONAL.zip, with the official
 binary kept beside it as a fallback.
 
 No performance claim is made. Neither engine binary was benchmarked or played
@@ -39,7 +39,7 @@ Engine binaries
 A) Official LumeGX 1.0.8 release binary (default engine in the standard zip)
    bytes:   16,666,112
    SHA-256: A171FC82E34D53BBCFF9AB59E1B527DCA29241C16F8F17A5106C92AE57C629FC
-   Used unchanged in Nacho-5600XT-low-tier.zip. The same binary is included
+   Used unchanged in nacho-low-tier.zip. The same binary is included
    in the optional package as the fallback executable in bin\, restored by
    USE-OFFICIAL-FALLBACK.cmd.
 
@@ -61,7 +61,7 @@ C) Native Zen 3 rebuild (RUSTFLAGS="-C target-cpu=znver3")
    requirement: AMD Zen 3 (or newer Zen) CPU. Older CPUs may crash. The target
             machine has a Ryzen 5 5500 (Zen 3).
    shipped: as the bin engine executable only in
-            Nacho-5600XT-native-znver3-OPTIONAL.zip. The official binary (A) is
+            nacho-native-znver3-OPTIONAL.zip. The official binary (A) is
             included there as the fallback.
 
 Skipped: fat LTO with codegen-units=1 had already been tested upstream
