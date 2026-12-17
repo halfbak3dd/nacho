@@ -1,16 +1,22 @@
-Nacho 5600 XT build record - low-tier RX 5600 XT package
+nacho build record - low-tier RDNA 1 package
 ========================================================
 
 Purpose
 -------
-This record documents the binaries used by the Nacho 5600 XT low-tier package
-and the optional native-CPU rebuild of the LumeGX 1.0.8 engine. The official
+This record documents the binaries used by the nacho low-tier package for
+RDNA 1 cards (Radeon RX 5000 series and related RDNA 1 cards) and the
+optional native-CPU rebuild of the LumeGX 1.0.8 engine. The official
 1.0.8 engine binary stays the default in nacho-low-tier.zip. The native
 binary ships only in nacho-native-znver3-OPTIONAL.zip, with the official
 binary kept beside it as a fallback.
 
 No performance claim is made. Neither engine binary was benchmarked or played
-in the game on the target RX 5600 XT / Ryzen 5 5500 machine by the packager.
+in the game on the target RX 5600 XT 6 GB / Ryzen 5 5500 machine by the
+packager. The upstream RDNA 1 engine build was confirmed playable on an
+RX 5600 XT 6 GB; the renamed/relabelled launcher build in this package has
+only passed its contract test so far, not a hardware launch. Upstream's engine
+fix was tested on an RX 5700 XT 8 GB; other Navi 10/12/14 cards are not
+confirmed (upstream triage notes list RX 5600 XT and RX 5500 XT reports).
 Any performance or stability comparison is left to the user on real hardware.
 
 Upstream source
@@ -69,15 +75,25 @@ Skipped: fat LTO with codegen-units=1 had already been tested upstream
 
 Nacho launcher
 --------------
-File:     Play Nacho 5600 XT.exe
-bytes:    18,944
-SHA-256:  E07ECBDCFD39DB4D3C80492094CAA0D786DA839ADB04295A111B88F4C0D2AE7D
+File:     Play Nacho Launcher.exe (renamed from Play Nacho 5600 XT.exe)
+bytes:    18,432
+SHA-256:  27C8A8936EE5A88E47EA081A27C1A26E8AF5C6C332D8516EEA92B30513E67F7C
 built:    .NET Framework csc.exe 14.8.10001.0 from launcher/PlayNacho5600XT.cs
-behavior: applies the RX 5600 XT / Series S first-run defaults, keeps frame
-          generation forced off, and sets the corner-weights records switch
-          (same switch as the RX 5700 XT preset script shipped in 1.0.8;
-          documented upstream as drawing records that read barycentrics
-          without the extra geometry stage). It does not change visuals.
+          (csc /nologo /codepage:65001 /optimize+ /target:winexe /platform:x64)
+          Strings updated for the rename and RDNA 1 scope: assembly
+          title/description/product, dialog title, package error text, desktop
+          shortcut name and description. Previous file Play Nacho 5600 XT.exe
+          (18,944 B, SHA
+          E07ECBDCFD39DB4D3C80492094CAA0D786DA839ADB04295A111B88F4C0D2AE7D).
+behavior: applies the RDNA 1 / Series S first-run defaults (tuned for the
+          RX 5600 XT 6 GB), keeps frame generation forced off, and sets the
+          corner-weights records switch (same switch as the RX 5700 XT preset
+          script shipped in 1.0.8; upstream describes it as removing the extra
+          geometry stage for records that read barycentrics, about 0.7 ms less
+          mesh drawing on the RX 5700 XT).
+tested:   contract test only for this renamed build (legacy launch contract,
+          files, settings, controls cleanup, shortcut target); not yet
+          launched on hardware.
 
 Other package notes
 -------------------
@@ -85,9 +101,12 @@ Other package notes
   official LumeGX 1.0.8 in both zips.
 - Saves and storage under data\7952987A\ are the migrated LumeGX progress; no
   cache or logs are included.
-- README files updated for the Nacho 5600 XT branding, optional native
-  candidate notes, Zen 3-only warning, official fallback instructions, and
-  the corner-weights clean-cache test note.
+- README files updated for the nacho branding and RDNA 1 scope (RX 5000
+  series), optional native candidate notes, Zen 3-only warning, official
+  fallback instructions, and the corner-weights clean-cache test note.
+- Renamed launcher creates Play Nacho Launcher.lnk; the old
+  Play Nacho 5600 XT.lnk shortcut from earlier packages is not updated and
+  should be deleted.
 
 Clean-cache test note
 ---------------------
