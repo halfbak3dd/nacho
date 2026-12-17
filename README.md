@@ -1,16 +1,23 @@
-# nacho - low-tier build and launcher (RX 5600 XT / RDNA 1)
+# nacho - low-tier build and launcher (RDNA 1 / RX 5000 series)
 
 **nacho** is a custom launcher and package for the **LumeGX 1.0.8**
-engine (GPL-3.0-or-later, upstream `gabztoo/LumeGX-RDNA1`), configured for an
-RX 5600 XT (RDNA 1) card. The official engine binary and official rendering
-are kept intact. The package includes the Nacho launcher, migrated LumeGX
+engine (GPL-3.0-or-later, upstream `gabztoo/LumeGX-RDNA1`), for AMD RDNA 1
+cards (Radeon RX 5000 series and related RDNA 1 Radeon Pro cards). The official
+engine binary and official rendering are kept intact; the engine selects its
+RDNA1 paths from the card's D3D12 capabilities and AMD RDNA1 device family.
+Defaults were tuned for an RX 5600 XT 6 GB; the upstream RDNA 1 engine build
+was confirmed playable there. This renamed/relabelled launcher build has
+string-only changes and has passed its contract test, not a hardware run yet.
+Upstream engine tests used an RX 5700 XT 8 GB; other Navi 10/12/14 cards are
+not confirmed (upstream triage notes list RX 5600 XT and RX 5500 XT reports).
+The package includes the Nacho launcher, migrated LumeGX saves/storage,
 saves/storage, FSR/D3D12/SDL3 runtime DLLs, and the official shader-replacement
 files. No game files, cache, or logs are included.
 
 ## Downloads
 
 Everything is attached to the
-[release nacho-v1.0.8](https://github.com/halfbak3dnacho/nacho/releases/tag/nacho-v1.0.8),
+[release nacho-v1.0.9](https://github.com/halfbak3dnacho/nacho/releases/tag/nacho-v1.0.9),
 and the same build files are stored directly in this repository on `main`:
 
 - packaged zips in the repository root: `nacho-low-tier.zip`,
@@ -19,16 +26,16 @@ and the same build files are stored directly in this repository on `main`:
 
 | File | What it is |
 |---|---|
-| [nacho-low-tier.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.8/nacho-low-tier.zip) | **Recommended.** Official LumeGX 1.0.8 engine binary unchanged; Nacho launcher; migrated saves/storage. |
-| [nacho-native-znver3-OPTIONAL.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.8/nacho-native-znver3-OPTIONAL.zip) | **Optional, Zen 3 CPUs only.** Same package with the engine rebuilt using `-C target-cpu=znver3`; official engine binary included as fallback. |
-| [LumeGX-RDNA1-d9b9e5e-source.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.8/LumeGX-RDNA1-d9b9e5e-source.zip) | Upstream source at commit `d9b9e5e` (GPL-3.0-or-later). |
+| [nacho-low-tier.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.9/nacho-low-tier.zip) | **Recommended.** Official LumeGX 1.0.8 engine binary unchanged; Nacho launcher; migrated saves/storage. |
+| [nacho-native-znver3-OPTIONAL.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.9/nacho-native-znver3-OPTIONAL.zip) | **Optional, Zen 3 CPUs only.** Same package with the engine rebuilt using `-C target-cpu=znver3`; official engine binary included as fallback. |
+| [LumeGX-RDNA1-d9b9e5e-source.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.9/LumeGX-RDNA1-d9b9e5e-source.zip) | Upstream source at commit `d9b9e5e` (GPL-3.0-or-later). |
 
 SHA-256 hashes and sizes: [nacho-sha256.txt](nacho-sha256.txt).
 
 ## Quick start
 
 1. Extract the zip anywhere, e.g. `C:\nacho`.
-2. Double-click **Play Nacho 5600 XT.exe**.
+2. Double-click **Play Nacho Launcher.exe**.
 3. On the first run only, pick the game folder that contains
    `game_scarlett_master.exe`.
 4. The first load builds the pipeline cache; leave the window open. Later
@@ -36,9 +43,12 @@ SHA-256 hashes and sizes: [nacho-sha256.txt](nacho-sha256.txt).
 5. Read `nacho-README.txt` inside the package for defaults,
    troubleshooting, clean-cache test notes, and native-build fallback steps.
 
+If updating from an earlier package, delete the old desktop shortcut
+`Play Nacho 5600 XT.lnk`; this launcher creates `Play Nacho Launcher.lnk`.
+
 The packages also include the upstream `LumeGX Launcher.exe` (LumeGX Vista by
 dgm21) unchanged as an optional advanced launcher. You do not need it when
-playing through `Play Nacho 5600 XT.exe`.
+playing through `Play Nacho Launcher.exe`.
 
 ## Defaults (applied on first run; later in-game changes persist)
 
@@ -47,9 +57,17 @@ playing through `Play Nacho 5600 XT.exe`.
 - Texture detail 1 level down, world LOD 0.5, stream budget 2500 MB
 - LumeGX RDNA1 fallbacks: mesh records, barycentrics, no-ray-tracing lighting
 - The Nacho launcher enables the corner-weights records switch (the same
-  switch used by 1.0.8's RX 5700 XT preset script; no visual change). When
-  comparing that switch on versus off, use a clean `cache\` folder for the
-  test run.
+  switch used by 1.0.8's RX 5700 XT preset script). Upstream describes it as
+  avoiding the extra geometry stage for records that read barycentrics (about
+  0.7 ms less mesh drawing on the RX 5700 XT). When comparing that switch on
+  versus off, use a clean `cache\` folder for the test run.
+
+Compatibility: the package does not gate on a specific RDNA 1 model. The
+defaults are conservative for 6-8 GB RDNA 1 cards. 4 GB and 3 GB RDNA 1 cards
+are not validated and may not run well (upstream calls 4 GB below the practical
+minimum). If one runs and VRAM is tight, try Texture detail `2 levels down`,
+FSR Performance, or a lower output resolution in the F10 menu. The engine's
+texture auto-drop also steps detail down when the card stays full.
 
 ## Optional native Zen 3 candidate
 
@@ -68,7 +86,8 @@ and hashes: [nacho-build-record.txt](nacho-build-record.txt).
 
 ## Tiers
 
-This is the low-tier build for RX 5600 XT-class RDNA 1 cards. Do not mix this
+This is the low-tier build for RDNA 1 cards (RX 5000 series / related RDNA 1
+Radeon Pro cards), with defaults tuned for an RX 5600 XT 6 GB. Do not mix this
 folder with other builds or tiers.
 
 ## Source and license
