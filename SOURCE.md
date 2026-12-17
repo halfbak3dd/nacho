@@ -6,7 +6,7 @@
 - Upstream repository: https://github.com/gabztoo/LumeGX-RDNA1
 - Commit: `d9b9e5e787613f529fd77745aad0505a9972d2c5` (`release: version 1.0.8`)
 - License: GPL-3.0-or-later; see [LICENSE](LICENSE)
-- Source archive: [LumeGX-RDNA1-d9b9e5e-source.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.9/LumeGX-RDNA1-d9b9e5e-source.zip)
+- Source archive: [LumeGX-RDNA1-d9b9e5e-source.zip](https://github.com/halfbak3dnacho/nacho/releases/download/nacho-v1.0.10/LumeGX-RDNA1-d9b9e5e-source.zip)
 
 ## nacho package
 
