@@ -9,7 +9,7 @@ This is a **public testing fork** for the pending **nacho low-tier launcher v3**
 - Test file: `nacho-launcher-v3-test.zip`
   - size: 84,179,417 bytes
   - SHA-256: `5EA700350C841BCF218CBA86B130726C75790417CCB59F1AD72438D96BCB7306`
-  - download: [nacho-testing-v3-20261217 release asset](https://github.com/halfbak3dd/nacho/releases/download/nacho-testing-v3-20261217/nacho-launcher-v3-test.zip)
+  - download: [nacho-testing-v3-20261217 release asset](https://github.com/halfbak3dnacho/nacho-test-build/releases/download/nacho-testing-v3-20261217/nacho-launcher-v3-test.zip)
 - Inside the zip: `Play Nacho Launcher.exe` (81,920 bytes, SHA-256
   `495AB0A6098512DAE06E5176375208FF00BB6175715BA2EEBEF99FFF9C425429`) plus the standard low-tier package.
 - What changed: **launcher only** - custom dark UI, chip/wordmark, profile card, theme cycle
@@ -69,9 +69,9 @@ This is a **public testing fork** for the pending **nacho low-tier launcher v3**
 
 Please open an issue on this testing fork:
 
-**[Open a launcher v3 test report](https://github.com/halfbak3dd/nacho/issues/new?template=testing-report.md)**
+**[Open a launcher v3 test report](https://github.com/halfbak3dnacho/nacho-test-build/issues/new?template=testing-report.md)**
 
-If the template is not shown, use [issues](https://github.com/halfbak3dd/nacho/issues) and copy the
+If the template is not shown, use [issues](https://github.com/halfbak3dnacho/nacho-test-build/issues) and copy the
 fields from [TESTING-REPORT-TEMPLATE.md](TESTING-REPORT-TEMPLATE.md) in this repository. One issue per test run/configuration is
 ideal; a short "works for me" with the required info below is still very useful.
 
