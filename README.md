@@ -105,4 +105,5 @@ folder with other builds or tiers.
 - Upstream project: [gabztoo/LumeGX-RDNA1](https://github.com/gabztoo/LumeGX-RDNA1)
   at commit `d9b9e5e787613f529fd77745aad0505a9972d2c5` (LumeGX 1.0.8).
 - nacho is the custom launcher/package layer for this build.
+- Launcher source: [launcher/PlayNachoLauncher.cs](launcher/PlayNachoLauncher.cs) and [launcher/README.md](launcher/README.md) (GPL-3.0-or-later).
 - License: GPL-3.0-or-later; see [LICENSE](LICENSE) and [SOURCE.md](SOURCE.md).
