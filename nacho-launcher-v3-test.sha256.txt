@@ -1,0 +1,11 @@
+Nacho Launcher v3 test candidate (RDNA 1) - RX 5600 XT / RX 5000 series
+=======================================================================
+Zip: nacho-launcher-v3-test.zip
+Zip bytes: 84179417
+Zip SHA-256: 5EA700350C841BCF218CBA86B130726C75790417CCB59F1AD72438D96BCB7306
+Entries: 199 (197 files + 2 empty directory entries), forward-slash paths, root nacho-launcher-v3-test/
+Launcher: Play Nacho Launcher.exe, 81,920 bytes, SHA-256 495AB0A6098512DAE06E5176375208FF00BB6175715BA2EEBEF99FFF9C425429
+Engine: official LumeGX 1.0.8 binary unchanged (SHA-256 A171FC82E34D53BBCFF9AB59E1B527DCA29241C16F8F17A5106C92AE57C629FC); bin\shader-replace files unchanged.
+Changes: Play Nacho Launcher.exe v3, launcher UI/branding only (Style B Medianoche default; theme cycle; profile card; Saves/Open logs/Backup/Theme/Advanced/About), additive LARP_NACHO_THEME env var, RDNA 1 scope labels (not RX 5600 XT-only), product name nacho, Haiku review fixes (theme write failure notice, drag reset, notice layout), candidate docs. No gameplay, renderer, shader, profile-default or performance change.
+Verified: launcher contract test passes with a ComSpec test double; previews rendered for four themes, About, setup, notice. Haiku code review APPROVE for separate candidate; rename/RDNA-1 label revision and claim wording follow-up reviewed before release (see status log).
+Not yet: RDNA 1 hardware run; F10/F9 in-game theming (phase 2). Standard nacho-low-tier.zip remains the safe default.
